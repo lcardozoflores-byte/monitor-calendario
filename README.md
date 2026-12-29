@@ -135,7 +135,8 @@
       } catch (err) {
         upd.textContent = 'Sin conexión: mostrando último estado';
       }
-    }
+    }[https://TU-USUARIO.github.io/monitor-calendario/](https://TU-USUARIO.github.io/monitor-calendario/)
+      
 
     cargarEventos();
     setInterval(cargarEventos, 30000); // Se actualiza solo cada 30 segundos
